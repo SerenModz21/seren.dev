@@ -33,7 +33,7 @@
 		"@commitlint/cli": "21.2.4",
 		"@commitlint/config-conventional": "21.2.4",
 		"@tailwindcss/vite": "4.3.5",
-		"@types/react": "19.3.2",
+		"@types/react": "19.3.3",
 		"@types/react-dom": "19.3.0",
 		"prettier": "3.10.1",
 		"prettier-plugin-astro": "1.1.2",
