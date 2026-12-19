@@ -39,7 +39,7 @@
 		"tailwindcss": "4.3.5",
 		"tw-animate-css": "1.5.0",
 		"typescript": "6.0.3",
-		"wrangler": "4.173.1"
+		"wrangler": "4.174.0"
 	},
 	"resolutions": {
 		"undici": "8.14.1"
