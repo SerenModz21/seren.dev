@@ -2,5 +2,6 @@
 
 [ -t 1 ] && exec < /dev/tty
 
-yarn pretty-quick --staged
+yarn oxfmt
+
 git update-index --again

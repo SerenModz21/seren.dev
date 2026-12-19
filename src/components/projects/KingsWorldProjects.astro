@@ -1,6 +1,6 @@
 ---
-import { fetchOrgRepos } from "~/lib/github";
 import GithubCard from "~/components/GithubCard.astro";
+import { fetchOrgRepos } from "~/lib/github";
 
 const kingsWorldRepos = await fetchOrgRepos("Kings-World");
 ---

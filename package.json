@@ -1,14 +1,14 @@
 {
 	"name": "seren.dev",
-	"type": "module",
 	"version": "0.0.1",
+	"type": "module",
 	"scripts": {
 		"dev": "astro dev",
 		"start": "astro dev",
 		"build": "astro check && astro build",
 		"preview": "astro preview",
 		"astro": "astro",
-		"format": "prettier -wu .",
+		"format": "oxfmt",
 		"wrangler": "wrangler"
 	},
 	"dependencies": {
@@ -35,10 +35,7 @@
 		"@tailwindcss/vite": "4.3.5",
 		"@types/react": "19.3.4",
 		"@types/react-dom": "19.3.0",
-		"prettier": "3.10.3",
-		"prettier-plugin-astro": "1.1.2",
-		"prettier-plugin-tailwindcss": "0.8.1",
-		"pretty-quick": "4.2.2",
+		"oxfmt": "0.83.0",
 		"tailwindcss": "4.3.5",
 		"tw-animate-css": "1.5.0",
 		"typescript": "6.0.3",

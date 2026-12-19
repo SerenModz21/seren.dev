@@ -1,10 +1,11 @@
 ---
 import { Image } from "astro:assets";
+import { ArrowLeftIcon, HouseIcon } from "lucide-react";
+
+import { Button, buttonVariants } from "~/components/ui/button";
+import PageLayout from "~/layouts/PageLayout.astro";
 
 import cat from "../assets/cat-404.svg";
-import PageLayout from "~/layouts/PageLayout.astro";
-import { Button, buttonVariants } from "~/components/ui/button";
-import { ArrowLeftIcon, HouseIcon } from "lucide-react";
 ---
 
 <PageLayout
@@ -17,7 +18,7 @@ import { ArrowLeftIcon, HouseIcon } from "lucide-react";
 
 		<h1 class="text-4xl font-bold">404</h1>
 		<p class="text-center text-2xl">Sorry, this page couldn't be found.</p>
-		<p class="text-muted-foreground text-center">
+		<p class="text-center text-muted-foreground">
 			But dont worry, you can find plenty of other things on the homepage.
 		</p>
 

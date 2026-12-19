@@ -1,14 +1,14 @@
 {
 	// Editor
-	"editor.defaultFormatter": "esbenp.prettier-vscode",
+	"editor.defaultFormatter": "oxc.oxc-vscode",
 	"editor.formatOnSave": true,
 
 	// Package Manager
 	"npm.packageManager": "yarn",
 
 	// TypeScript
-	"typescript.tsdk": "node_modules/typescript/lib",
-	"typescript.enablePromptUseWorkspaceTsdk": true,
+	"js/ts.tsdk.path": "node_modules/typescript/lib",
+	"js/ts.tsdk.promptToUseWorkspaceVersion": true,
 
 	// SonarQube
 	"sonarlint.connectedMode.project": {

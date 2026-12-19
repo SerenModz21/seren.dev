@@ -1,6 +1,6 @@
 ---
-import { fetchUserRepos } from "~/lib/github";
 import GithubCard from "~/components/GithubCard.astro";
+import { fetchUserRepos } from "~/lib/github";
 
 const personalRepos = await fetchUserRepos("SerenModz21");
 ---

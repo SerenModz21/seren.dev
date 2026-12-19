@@ -1,8 +1,9 @@
 ---
-import { Button } from "./ui/button";
 import { Image } from "astro:assets";
-import { Card } from "./ui/card";
 import { ExternalLinkIcon } from "lucide-react";
+
+import { Button } from "./ui/button";
+import { Card } from "./ui/card";
 
 interface Props {
 	url: string;
@@ -28,7 +29,7 @@ const [company] = name.split(" - ");
 
 	<div>
 		<h2 class="text-lg font-semibold text-balance">{name}</h2>
-		<p class="text-muted-foreground text-sm">{description}</p>
+		<p class="text-sm text-muted-foreground">{description}</p>
 		<a href={url} target="_blank" rel="noopener noreferrer">
 			<Button variant="link" className="cursor-pointer px-0! text-sm">
 				<span>View Referral</span>

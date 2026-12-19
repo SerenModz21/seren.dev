@@ -1,10 +1,10 @@
 ---
-import ThemeToggle from "./ThemeToggle.astro";
 import MainNav from "./MainNav.astro";
 import MobileNav from "./MobileNav";
+import ThemeToggle from "./ThemeToggle.astro";
 ---
 
-<div class="bg-background/80 sticky top-0 flex h-14 w-full backdrop-blur-lg">
+<div class="sticky top-0 flex h-14 w-full bg-background/80 backdrop-blur-lg">
 	<header class="container flex items-center justify-between">
 		<MainNav />
 		<MobileNav client:visible />
