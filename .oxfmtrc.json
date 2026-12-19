@@ -1,0 +1,16 @@
+{
+	"$schema": "./node_modules/oxfmt/configuration_schema.json",
+	"printWidth": 80,
+	"sortImports": {},
+	"sortTailwindcss": {
+		"stylesheet": "src/styles/globals.css"
+	},
+	"astro": {},
+	"associations": [
+		{
+			"files": ["*.astro"],
+			"language": "astro"
+		}
+	],
+	"ignorePatterns": [".yarn", "worker-configuration.d.ts"]
+}

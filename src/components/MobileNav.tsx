@@ -1,7 +1,9 @@
 import { MenuIcon } from "lucide-react";
+
+import { navbarLinks } from "~/lib/navigation";
+
 import { Button } from "./ui/button";
 import { Popover, PopoverContent, PopoverTrigger } from "./ui/popover";
-import { navbarLinks } from "~/lib/navigation";
 
 export default function MobileNav() {
 	return (
@@ -12,7 +14,7 @@ export default function MobileNav() {
 					<span className="sr-only">Toggle mobile nav</span>
 				</Button>
 			</PopoverTrigger>
-			<PopoverContent className="bg-popover/80 w-screen rounded-none border-x-0 backdrop-blur-lg">
+			<PopoverContent className="w-screen rounded-none border-x-0 bg-popover/80 backdrop-blur-lg">
 				<nav className="flex flex-col gap-2">
 					{navbarLinks.map((link) => (
 						<Button

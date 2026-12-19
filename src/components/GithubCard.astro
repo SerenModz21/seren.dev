@@ -1,5 +1,14 @@
 ---
+import { Image } from "astro:assets";
+import {
+	CircleIcon,
+	StarIcon,
+	GitForkIcon,
+	ExternalLinkIcon,
+} from "lucide-react";
+
 import { fetchUserRepos } from "../lib/github";
+import { Badge } from "./ui/badge";
 import {
 	Card,
 	CardDescription,
@@ -7,14 +16,6 @@ import {
 	CardHeader,
 	CardTitle,
 } from "./ui/card";
-import {
-	CircleIcon,
-	StarIcon,
-	GitForkIcon,
-	ExternalLinkIcon,
-} from "lucide-react";
-import { Badge } from "./ui/badge";
-import { Image } from "astro:assets";
 
 interface Props {
 	repo: Awaited<ReturnType<typeof fetchUserRepos>>[number];
@@ -74,7 +75,7 @@ const repoLanguageColour = repo.language
 			<p class="line-clamp-3 text-sm text-ellipsis">{repo.description}</p>
 		</CardDescription>
 	</CardHeader>
-	<CardFooter className="text-muted-foreground gap-4 text-xs">
+	<CardFooter className="gap-4 text-xs text-muted-foreground">
 		{repo.language && (
 			<div class="flex items-center" title="Language">
 				{repoLanguageColour && (

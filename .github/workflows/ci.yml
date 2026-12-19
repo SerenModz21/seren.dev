@@ -49,8 +49,8 @@ jobs:
       - name: Install Dependencies
         run: yarn --immutable
 
-      - name: Run Prettier
-        run: yarn prettier --check .
+      - name: Format Files
+        run: yarn oxfmt
 
   commitlint:
     name: Commit Message Linting
