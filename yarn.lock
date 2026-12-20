@@ -32,20 +32,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@astrojs/cloudflare@npm:14.4.11":
-  version: 14.4.11
-  resolution: "@astrojs/cloudflare@npm:14.4.11"
+"@astrojs/cloudflare@npm:15.0.0":
+  version: 15.0.0
+  resolution: "@astrojs/cloudflare@npm:15.0.0"
   dependencies:
     "@astrojs/internal-helpers": "npm:^0.14.0"
     "@astrojs/underscore-redirects": "npm:^1.0.5"
-    "@cloudflare/vite-plugin": "npm:^1.72.0"
+    "@cloudflare/vite-plugin": "npm:^2.0.3"
     piccolore: "npm:^0.1.3"
     prismjs: "npm:^1.30.0"
-    vite: "npm:^8.4.1"
+    vite: "npm:^8.4.2"
   peerDependencies:
-    astro: ^7.4.0
-    wrangler: ^4.125.0
-  checksum: 10/87161b0358bfda38978c69a7dd5d39716cfd28b23eecc00a843290b04908858d552d378d580a56cf35fc9acc48f01fb7d3c02090bb76464889d7c9810afd0583
+    astro: ^7.5.0
+  checksum: 10/9198f3b229c004ef7661028ae425f6c67eb06871267b35bc43d9496c9542e09780650194a7b57dbc70efe8d554b9585f92928488c2374a6f4c7921dcb958d069
   languageName: node
   linkType: hard
 
@@ -508,10 +507,38 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@cloudflare/build-output-utils@npm:1.0.4":
+  version: 1.0.4
+  resolution: "@cloudflare/build-output-utils@npm:1.0.4"
+  dependencies:
+    "@cloudflare/config": "npm:1.3.0"
+  checksum: 10/17f0613fcb509396ae29727e621f582083d612ffc40a748e771c19197a143dadb9dd4eae303ff92a9f184351573fd56c5283897d64d3451bdfc7451df8cef61b
+  languageName: node
+  linkType: hard
+
+"@cloudflare/config@npm:1.3.0":
+  version: 1.3.0
+  resolution: "@cloudflare/config@npm:1.3.0"
+  dependencies:
+    zod: "npm:4.6.6"
+  checksum: 10/25b6c815c36fd3fb67c60744e4802e8edeb8ec1047f24d6a2bc141b0c5ba354ebff7ecf45950407d065e49d903100d4c353244c14d3e2ad1359b26c8bdb6d6d5
+  languageName: node
+  linkType: hard
+
 "@cloudflare/kv-asset-handler@npm:0.5.1":
   version: 0.5.1
   resolution: "@cloudflare/kv-asset-handler@npm:0.5.1"
   checksum: 10/62521f23bd871039555e84533047d6503ee01448468d3b6daef7d324b992b23e4bc2f3ee668439fbd0126f266207a7daa9f20a73b0710e63fa56d7bd4bf3c003
+  languageName: node
+  linkType: hard
+
+"@cloudflare/runtime-types@npm:1.0.6":
+  version: 1.0.6
+  resolution: "@cloudflare/runtime-types@npm:1.0.6"
+  dependencies:
+    miniflare: "npm:5.20261216.0"
+    workerd: "npm:1.20261216.1"
+  checksum: 10/302780fba02ad2d6967a05dc25437c82d5ace3243907e90c744c3279a6765d7de7258ea4a6782601f3f5c210669c89ee7e05855cf0044eac2809749a2b32927e
   languageName: node
   linkType: hard
 
@@ -528,26 +555,20 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/vite-plugin@npm:^1.72.0":
-  version: 1.72.2
-  resolution: "@cloudflare/vite-plugin@npm:1.72.2"
+"@cloudflare/vite-plugin@npm:^2.0.3":
+  version: 2.2.0
+  resolution: "@cloudflare/vite-plugin@npm:2.2.0"
   dependencies:
+    "@cloudflare/build-output-utils": "npm:1.0.4"
+    "@cloudflare/config": "npm:1.3.0"
+    "@cloudflare/runtime-types": "npm:1.0.6"
     "@cloudflare/unenv-preset": "npm:2.16.2"
-    miniflare: "npm:5.20261201.0-beta"
+    miniflare: "npm:5.20261216.0"
     unenv: "npm:2.0.0-rc.24"
-    wrangler: "npm:4.171.0"
     ws: "npm:8.23.1"
   peerDependencies:
-    vite: ^6.1.0 || ^7.0.0 || ^8.0.0
-    wrangler: ^4.171.0
-  checksum: 10/75a9335f0d5d2341fa36f321a8b25b1cb7146818cdd7a43940017f28cc78a2a4fb93da31997f68e52e43a4f7ce426e3f07ab5a561b041790de1e5330a52b2353
-  languageName: node
-  linkType: hard
-
-"@cloudflare/workerd-darwin-64@npm:1.20261201.1":
-  version: 1.20261201.1
-  resolution: "@cloudflare/workerd-darwin-64@npm:1.20261201.1"
-  conditions: os=darwin & cpu=x64
+    vite: ^7.0.0 || ^8.0.0
+  checksum: 10/7f111ce58d1308dca999c89a48034910e4d1f890e11398443ca6234f27575b5288206a1ee517b88014d6e12d064c9698b130a51dde3052eeb92354d8da3b444d
   languageName: node
   linkType: hard
 
@@ -558,10 +579,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workerd-darwin-arm64@npm:1.20261201.1":
-  version: 1.20261201.1
-  resolution: "@cloudflare/workerd-darwin-arm64@npm:1.20261201.1"
-  conditions: os=darwin & cpu=arm64
+"@cloudflare/workerd-darwin-64@npm:1.20261216.1":
+  version: 1.20261216.1
+  resolution: "@cloudflare/workerd-darwin-64@npm:1.20261216.1"
+  conditions: os=darwin & cpu=x64
   languageName: node
   linkType: hard
 
@@ -572,10 +593,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workerd-linux-64@npm:1.20261201.1":
-  version: 1.20261201.1
-  resolution: "@cloudflare/workerd-linux-64@npm:1.20261201.1"
-  conditions: os=linux & cpu=x64
+"@cloudflare/workerd-darwin-arm64@npm:1.20261216.1":
+  version: 1.20261216.1
+  resolution: "@cloudflare/workerd-darwin-arm64@npm:1.20261216.1"
+  conditions: os=darwin & cpu=arm64
   languageName: node
   linkType: hard
 
@@ -586,10 +607,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workerd-linux-arm64@npm:1.20261201.1":
-  version: 1.20261201.1
-  resolution: "@cloudflare/workerd-linux-arm64@npm:1.20261201.1"
-  conditions: os=linux & cpu=arm64
+"@cloudflare/workerd-linux-64@npm:1.20261216.1":
+  version: 1.20261216.1
+  resolution: "@cloudflare/workerd-linux-64@npm:1.20261216.1"
+  conditions: os=linux & cpu=x64
   languageName: node
   linkType: hard
 
@@ -600,16 +621,23 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workerd-windows-64@npm:1.20261201.1":
-  version: 1.20261201.1
-  resolution: "@cloudflare/workerd-windows-64@npm:1.20261201.1"
-  conditions: os=win32 & cpu=x64
+"@cloudflare/workerd-linux-arm64@npm:1.20261216.1":
+  version: 1.20261216.1
+  resolution: "@cloudflare/workerd-linux-arm64@npm:1.20261216.1"
+  conditions: os=linux & cpu=arm64
   languageName: node
   linkType: hard
 
 "@cloudflare/workerd-windows-64@npm:1.20261210.1":
   version: 1.20261210.1
   resolution: "@cloudflare/workerd-windows-64@npm:1.20261210.1"
+  conditions: os=win32 & cpu=x64
+  languageName: node
+  linkType: hard
+
+"@cloudflare/workerd-windows-64@npm:1.20261216.1":
+  version: 1.20261216.1
+  resolution: "@cloudflare/workerd-windows-64@npm:1.20261216.1"
   conditions: os=win32 & cpu=x64
   languageName: node
   linkType: hard
@@ -621,20 +649,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@cloudflare/workers-utils@npm:0.61.0":
-  version: 0.61.0
-  resolution: "@cloudflare/workers-utils@npm:0.61.0"
-  dependencies:
-    "@cspotcode/source-map-support": "npm:0.8.1"
-    chalk: "npm:5.3.0"
-    dotenv: "npm:16.3.1"
-    undici: "npm:7.30.2"
-  peerDependencies:
-    vitest: ^4.1.0 || ^5.0.0
-  peerDependenciesMeta:
-    vitest:
-      optional: true
-  checksum: 10/f9b59e8583ccadc28841d3bfea34c4e522c80c5119dc0333dbfe1610f4dde11a5845ee2e3093ff210fd646f5470e924976b4047d3c436b159fe818ffb250f1e0
+"@cloudflare/workers-types@npm:5.20261216.1":
+  version: 5.20261216.1
+  resolution: "@cloudflare/workers-types@npm:5.20261216.1"
+  checksum: 10/eeb2ff7122782d8fc70c92f9dc11f13fdcc4bed9b9da085ade8e645d3f39e114d44110d8e348daf11709c8c4cf3679027aff2688d2cd61752cfd726631f1e54e
   languageName: node
   linkType: hard
 
@@ -5871,25 +5889,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"miniflare@npm:5.20261201.0-beta":
-  version: 5.20261201.0-beta
-  resolution: "miniflare@npm:5.20261201.0-beta"
-  dependencies:
-    "@cspotcode/source-map-support": "npm:0.8.1"
-    sharp: "npm:0.35.5"
-    undici: "npm:7.30.2"
-    workerd: "npm:1.20261201.1"
-    ws: "npm:8.23.1"
-    youch: "npm:4.1.0-beta.10"
-  peerDependencies:
-    kerberos: ^2.0.0
-  peerDependenciesMeta:
-    kerberos:
-      optional: true
-  checksum: 10/dc8c64d1e22294e10c3e82bb7a2156b4bc66e8c2d74db2d6ed42bed74a8e59e74cea13d92eaa122c5561b7c61b856b130c7d531859858762c899e4344e9d1321
-  languageName: node
-  linkType: hard
-
 "miniflare@npm:5.20261210.1":
   version: 5.20261210.1
   resolution: "miniflare@npm:5.20261210.1"
@@ -5909,6 +5908,28 @@ __metadata:
     kerberos:
       optional: true
   checksum: 10/83a46a1550978f03bb6ceb7e0cd2c38fd19444d7b0298ffbcf00134f6d2d3f79b916d4ae95adfbd6cc01bc2478354a9ee8e0e63e9efeea9f1d778ea967854265
+  languageName: node
+  linkType: hard
+
+"miniflare@npm:5.20261216.0":
+  version: 5.20261216.0
+  resolution: "miniflare@npm:5.20261216.0"
+  dependencies:
+    "@cloudflare/workers-types": "npm:5.20261216.1"
+    "@cspotcode/source-map-support": "npm:0.8.1"
+    "@types/ws": "npm:8.5.10"
+    sharp: "npm:0.35.5"
+    undici: "npm:8.13.1"
+    workerd: "npm:1.20261216.1"
+    ws: "npm:8.23.1"
+    youch: "npm:4.1.0-beta.10"
+    zod: "npm:4.6.6"
+  peerDependencies:
+    kerberos: ^2.0.0
+  peerDependenciesMeta:
+    kerberos:
+      optional: true
+  checksum: 10/869c5d031bba6561b51a552d40e0d17978ebe229f398b5dd4297169101d9bd400529721eae96d2500d86a2a9f714851cdf540e7fde80fabe4c7e9c5b2c232016
   languageName: node
   linkType: hard
 
@@ -6757,7 +6778,7 @@ __metadata:
   resolution: "seren.dev@workspace:."
   dependencies:
     "@astrojs/check": "npm:0.9.12"
-    "@astrojs/cloudflare": "npm:14.4.11"
+    "@astrojs/cloudflare": "npm:15.0.0"
     "@astrojs/react": "npm:7.1.10"
     "@astrojs/sitemap": "npm:3.7.8"
     "@commitlint/cli": "npm:21.3.0"
@@ -7503,7 +7524,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"vite@npm:^8.4.1, vite@npm:^8.4.2":
+"vite@npm:^8.4.2":
   version: 8.4.2
   resolution: "vite@npm:8.4.2"
   dependencies:
@@ -7841,32 +7862,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"workerd@npm:1.20261201.1":
-  version: 1.20261201.1
-  resolution: "workerd@npm:1.20261201.1"
-  dependencies:
-    "@cloudflare/workerd-darwin-64": "npm:1.20261201.1"
-    "@cloudflare/workerd-darwin-arm64": "npm:1.20261201.1"
-    "@cloudflare/workerd-linux-64": "npm:1.20261201.1"
-    "@cloudflare/workerd-linux-arm64": "npm:1.20261201.1"
-    "@cloudflare/workerd-windows-64": "npm:1.20261201.1"
-  dependenciesMeta:
-    "@cloudflare/workerd-darwin-64":
-      optional: true
-    "@cloudflare/workerd-darwin-arm64":
-      optional: true
-    "@cloudflare/workerd-linux-64":
-      optional: true
-    "@cloudflare/workerd-linux-arm64":
-      optional: true
-    "@cloudflare/workerd-windows-64":
-      optional: true
-  bin:
-    workerd: bin/workerd
-  checksum: 10/6d1d0e27458bba00f46d89df4ad8c1807b83a2fdf0a7f8036d83698e59536473ffe73aea02df212411e88474456cc16d919a7a54263ab44d0f72797787f280df
-  languageName: node
-  linkType: hard
-
 "workerd@npm:1.20261210.1":
   version: 1.20261210.1
   resolution: "workerd@npm:1.20261210.1"
@@ -7893,37 +7888,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"wrangler@npm:4.171.0":
-  version: 4.171.0
-  resolution: "wrangler@npm:4.171.0"
+"workerd@npm:1.20261216.1":
+  version: 1.20261216.1
+  resolution: "workerd@npm:1.20261216.1"
   dependencies:
-    "@cloudflare/kv-asset-handler": "npm:0.5.1"
-    "@cloudflare/unenv-preset": "npm:2.16.2"
-    "@cloudflare/workers-utils": "npm:0.61.0"
-    "@cspotcode/source-map-support": "npm:0.8.1"
-    "@types/yargs": "npm:17.0.24"
-    cloudflare: "npm:5.2.0"
-    devtools-protocol: "npm:0.0.1182435"
-    esbuild: "npm:0.28.2"
-    fsevents: "npm:2.3.3"
-    miniflare: "npm:5.20261201.0-beta"
-    path-to-regexp: "npm:6.3.0"
-    undici: "npm:7.30.2"
-    unenv: "npm:2.0.0-rc.24"
-    workerd: "npm:1.20261201.1"
-  peerDependencies:
-    "@cloudflare/workers-types": ^5.20261201.1
+    "@cloudflare/workerd-darwin-64": "npm:1.20261216.1"
+    "@cloudflare/workerd-darwin-arm64": "npm:1.20261216.1"
+    "@cloudflare/workerd-linux-64": "npm:1.20261216.1"
+    "@cloudflare/workerd-linux-arm64": "npm:1.20261216.1"
+    "@cloudflare/workerd-windows-64": "npm:1.20261216.1"
   dependenciesMeta:
-    fsevents:
+    "@cloudflare/workerd-darwin-64":
       optional: true
-  peerDependenciesMeta:
-    "@cloudflare/workers-types":
+    "@cloudflare/workerd-darwin-arm64":
+      optional: true
+    "@cloudflare/workerd-linux-64":
+      optional: true
+    "@cloudflare/workerd-linux-arm64":
+      optional: true
+    "@cloudflare/workerd-windows-64":
       optional: true
   bin:
-    cf-wrangler: bin/cf-wrangler.js
-    wrangler: bin/wrangler.js
-    wrangler2: bin/wrangler.js
-  checksum: 10/aab7a473771cfd3af6ad4724a796887d78f7379348643ff7be258f1f40011fc3eaa698aa7e43bae05a421d54924af7e2eede395d8132ebba630678b5bb8090cd
+    workerd: bin/workerd
+  checksum: 10/39c0907cc1212a2f5c4c5bf9cf8451ed2229cebd14ecf2c2cdc5c0b410f8fc39536c99dab73c235e0b59a47b7d5f75ff68d199d717c08c20986f885e98040b83
   languageName: node
   linkType: hard
 
