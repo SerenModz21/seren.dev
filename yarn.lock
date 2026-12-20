@@ -5742,7 +5742,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lucide-react@npm:^1.93.0":
+"lucide-react@npm:^1.94.0":
   version: 1.94.0
   resolution: "lucide-react@npm:1.94.0"
   peerDependencies:
@@ -6772,7 +6772,7 @@ __metadata:
     astro: "npm:^7.5.2"
     class-variance-authority: "npm:^0.7.1"
     cn: "npm:^0.5.2"
-    lucide-react: "npm:^1.93.0"
+    lucide-react: "npm:^1.94.0"
     oxfmt: "npm:0.83.0"
     radix-ui: "npm:^1.9.0"
     react: "npm:^19.3.1"
