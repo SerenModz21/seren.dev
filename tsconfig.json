@@ -8,6 +8,6 @@
 			"~/public/*": ["./public/*"]
 		}
 	},
-	"include": [".astro/types.d.ts", "**/*"],
+	"include": [".astro/types.d.ts", "**/*", ".cloudflare/types/index.d.ts"],
 	"exclude": ["dist"]
 }

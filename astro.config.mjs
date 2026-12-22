@@ -6,6 +6,7 @@ import { defineConfig } from "astro/config";
 
 // https://astro.build/config
 export default defineConfig({
+	session: false,
 	adapter: cloudflare({ imageService: "compile" }),
 	site: "https://seren.dev",
 	integrations: [react(), sitemap({ lastmod: new Date() })],
