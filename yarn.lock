@@ -32,7 +32,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@astrojs/cloudflare@npm:^15.0.0":
+"@astrojs/cloudflare@npm:15.0.0":
   version: 15.0.0
   resolution: "@astrojs/cloudflare@npm:15.0.0"
   dependencies:
@@ -548,6 +548,23 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@cloudflare/vite-plugin@npm:2.2.2":
+  version: 2.2.2
+  resolution: "@cloudflare/vite-plugin@npm:2.2.2"
+  dependencies:
+    "@cloudflare/build-output-utils": "npm:1.0.5"
+    "@cloudflare/config": "npm:1.3.1"
+    "@cloudflare/runtime-types": "npm:1.0.8"
+    "@cloudflare/unenv-preset": "npm:2.16.2"
+    miniflare: "npm:5.20261217.1"
+    unenv: "npm:2.0.0-rc.24"
+    ws: "npm:8.23.1"
+  peerDependencies:
+    vite: ^7.0.0 || ^8.0.0
+  checksum: 10/bbe43f8c5e9016d2f32a2c05057a9e36aa747e2fc81c2756dd0bf7c052ecaf2fcb84816b730a02a97dd5247518d8bd13b16ff699bae5f06d7d3a1ccd6a53e885
+  languageName: node
+  linkType: hard
+
 "@cloudflare/vite-plugin@npm:^2.0.3":
   version: 2.2.3
   resolution: "@cloudflare/vite-plugin@npm:2.2.3"
@@ -562,23 +579,6 @@ __metadata:
   peerDependencies:
     vite: ^7.0.0 || ^8.0.0
   checksum: 10/e0aa920828b7f934b93781cbb05e460765b81b1a646ab3e91d0472ef2647453638e3527db6a8330746ce8cd7d404c79f1888f25d7e794d241167a96d61a80135
-  languageName: node
-  linkType: hard
-
-"@cloudflare/vite-plugin@npm:^2.2.2":
-  version: 2.2.2
-  resolution: "@cloudflare/vite-plugin@npm:2.2.2"
-  dependencies:
-    "@cloudflare/build-output-utils": "npm:1.0.5"
-    "@cloudflare/config": "npm:1.3.1"
-    "@cloudflare/runtime-types": "npm:1.0.8"
-    "@cloudflare/unenv-preset": "npm:2.16.2"
-    miniflare: "npm:5.20261217.1"
-    unenv: "npm:2.0.0-rc.24"
-    ws: "npm:8.23.1"
-  peerDependencies:
-    vite: ^7.0.0 || ^8.0.0
-  checksum: 10/bbe43f8c5e9016d2f32a2c05057a9e36aa747e2fc81c2756dd0bf7c052ecaf2fcb84816b730a02a97dd5247518d8bd13b16ff699bae5f06d7d3a1ccd6a53e885
   languageName: node
   linkType: hard
 
@@ -4204,7 +4204,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cf@npm:^1.2.0":
+"cf@npm:1.2.0":
   version: 1.2.0
   resolution: "cf@npm:1.2.0"
   dependencies:
@@ -6088,10 +6088,10 @@ __metadata:
   resolution: "seren.dev@workspace:."
   dependencies:
     "@astrojs/check": "npm:0.9.12"
-    "@astrojs/cloudflare": "npm:^15.0.0"
+    "@astrojs/cloudflare": "npm:15.0.0"
     "@astrojs/react": "npm:7.1.10"
     "@astrojs/sitemap": "npm:3.7.8"
-    "@cloudflare/vite-plugin": "npm:^2.2.2"
+    "@cloudflare/vite-plugin": "npm:2.2.2"
     "@commitlint/cli": "npm:21.3.0"
     "@commitlint/config-conventional": "npm:21.3.0"
     "@fontsource-variable/geist": "npm:^5.3.1"
@@ -6102,7 +6102,7 @@ __metadata:
     "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.3.0"
     astro: "npm:^7.5.2"
-    cf: "npm:^1.2.0"
+    cf: "npm:1.2.0"
     class-variance-authority: "npm:^0.7.1"
     cn: "npm:^0.5.2"
     lucide-react: "npm:^1.94.0"
