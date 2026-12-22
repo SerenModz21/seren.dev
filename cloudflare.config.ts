@@ -4,7 +4,7 @@ import { bindings, defineConfig } from "cf/config";
 export default defineConfig({
 	worker: {
 		name: "seren-dev",
-		compatibilityDate: "2026-12-22", // "2026-03-12"
+		compatibilityDate: "2026-12-22",
 		entrypoint,
 		workersDev: false,
 		previewUrls: true,
