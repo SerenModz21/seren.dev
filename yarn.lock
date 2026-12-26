@@ -4188,9 +4188,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cf@npm:1.3.0":
-  version: 1.3.0
-  resolution: "cf@npm:1.3.0"
+"cf@npm:1.4.0":
+  version: 1.4.0
+  resolution: "cf@npm:1.4.0"
   dependencies:
     "@cloudflare/build-output-utils": "npm:^1.0.0"
     "@cloudflare/config": "npm:^1.0.0"
@@ -4199,7 +4199,7 @@ __metadata:
   bin:
     cf: ./bin/cf
     cloudflare: ./bin/cf
-  checksum: 10/37d04493508cf5614c87dfbbd1a7f4b0dd49927c2b38b5e719cf8e2ffc4fd07a8d3122b65a0fb6d18ef151b5dbb54420301e75dfd52ca7fac9e3fd16898f262b
+  checksum: 10/69a03fd2fc7767c0a439df12e50bf9897fbc79a9eb5e4a70a27efef42016f06f65769e77b4894e7f3bf2eb7308d9d85dec20174b8329d8a11ae2dabd7eb864b5
   languageName: node
   linkType: hard
 
@@ -6086,7 +6086,7 @@ __metadata:
     "@types/react": "npm:19.3.4"
     "@types/react-dom": "npm:19.3.0"
     astro: "npm:^7.5.3"
-    cf: "npm:1.3.0"
+    cf: "npm:1.4.0"
     class-variance-authority: "npm:^0.7.1"
     cn: "npm:^0.5.2"
     lucide-react: "npm:^1.96.0"
