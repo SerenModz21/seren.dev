@@ -1008,17 +1008,17 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@fontsource-variable/geist-mono@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource-variable/geist-mono@npm:5.3.1"
-  checksum: 10/4510bf61645e5cad759f6a23b5ca2e4110d3eea9e5627cef8f69af99a900263f94e867e81d9b348bc1ef89e67c4245ee302a21cd76cec199675ab4d55ae4399d
+"@fontsource-variable/geist-mono@npm:^6.0.1":
+  version: 6.0.2
+  resolution: "@fontsource-variable/geist-mono@npm:6.0.2"
+  checksum: 10/5982697f485889ec686d5de2e0fc37a9fd97d2bdfb8fecc3596152755c09be53e14a308392f06ac110055c11dbc70a5051408a463952e3a6b379a2513da2753d
   languageName: node
   linkType: hard
 
-"@fontsource-variable/geist@npm:^5.3.1":
-  version: 5.3.1
-  resolution: "@fontsource-variable/geist@npm:5.3.1"
-  checksum: 10/3de1206b9aad7a8e0f1d3b5c2ec89bf08e37e12b4a97fd9d81d07f15466a67055044f3d3bbc0498a789009d3ca1982606bb2aec1fb40e50d1f7a756ae7e27dd8
+"@fontsource-variable/geist@npm:^6.0.1":
+  version: 6.0.2
+  resolution: "@fontsource-variable/geist@npm:6.0.2"
+  checksum: 10/189f8865cc7b2ad7d85fa6625d8b2f2b41d2eb6d76a7f49069cf21d85a5d75094b0c798a0e8e553ff9cb1b6aff0d488b941d8071c0f53e4addaac52c84782dcf
   languageName: node
   linkType: hard
 
@@ -6076,8 +6076,8 @@ __metadata:
     "@cloudflare/vite-plugin": "npm:2.2.3"
     "@commitlint/cli": "npm:21.3.0"
     "@commitlint/config-conventional": "npm:21.3.0"
-    "@fontsource-variable/geist": "npm:^5.3.1"
-    "@fontsource-variable/geist-mono": "npm:^5.3.1"
+    "@fontsource-variable/geist": "npm:^6.0.1"
+    "@fontsource-variable/geist-mono": "npm:^6.0.1"
     "@octokit/plugin-retry": "npm:^8.1.1"
     "@octokit/rest": "npm:^22.0.1"
     "@tailwindcss/vite": "npm:4.3.5"
